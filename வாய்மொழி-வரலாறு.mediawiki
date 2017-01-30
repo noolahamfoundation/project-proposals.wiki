@@ -3,6 +3,8 @@
 == எடுத்துக்காட்டுச் செயற்திட்டங்கள் ==
 * HerStories - herstoryarchive.org - இலங்கை
 * storycorps.org - USA
+* library.columbia.edu/locations/ccoh.html
+* penangoralhistory.wordpress.com
 
 == நுட்பங்கள் ==
 * https://github.com/digitalutsc/islandora_solution_pack_oralhistories
@@ -10,6 +12,7 @@
 
 == Organizations ==
 * http://www.oralhistory.org/
+* https://ohaindia.wordpress.com/
 
 == மேற்கோள்கள் ==
 * [http://journal.code4lib.org/articles/12176 Supporting Oral Histories in Islandora]
