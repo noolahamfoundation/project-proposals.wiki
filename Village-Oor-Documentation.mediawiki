@@ -37,35 +37,6 @@ Oor is where we live and/or where we feel attachment to.  Oor forms a basic unit
 * Online portal
 * Map and Data
 
-== Documentation Template (Sample) ==
-* Name
-* History
-* Administrative Units Info
-* Map of the Village - Point, and/or Polygon
-* Organizations 
-:* Schools
-:* Hospitals / Health Centres
-:* Community Centres
-:* Nearest Libraries
-:* Common Markets
-:* Religious Places
-* Natural Environment
-:* Water Bodies
-:* Forest
-:* Parks
-* Infrastructure
-:* Roads
-:* Playgrounds
-* Photographs of people
-* History
-* Economy & Industry & Handicrafts
-* Culture, Music
-* Festivals 
-* Social Issues
-:* Caste
-:* Women Rights
-:* LGBTQ
-
 == References ==
 *http://www.popline.org/node/416536
 *http://village.auroranewyork.org/wp-content/uploads/2010/11/Documentation.pdf
@@ -78,24 +49,43 @@ Oor is where we live and/or where we feel attachment to.  Oor forms a basic unit
 *http://hub.hku.hk/handle/10722/208067
 
 == Appendix ==
-<u>Appendix - Literature Review</u>
 *Name
 *Name Origin
 *History
-*Statistics
-*Demographics
-*People
+*Administrative Units Info
+:* Map of the Village - Point, and/or Polygon
+* Natural & Built Environment
+:* Water Bodies
+:* Forest
+:* Parks
+:* Roads
+:* Landmarks
+*Statistics and Indicators
+:* Demographics
+:* Education
+:* Health
+:* Economy
+:* Environment
+*People & Demographics
 *Organizations
-*Culture and Society
-**Religion
-***Temples/Churches
+:* Schools
+:* Hospitals and Health Centres
+:* Community Centres
+:* Libraries
+:* Common Markets
+:* Playgrounds
+:* Tourist Attractions
+:* Religious Places
 *Education
-**Schools
-*Economy
+*Culture & Arts
+:* Festivals 
+*Economy & Handicrafts
 **Key Economic Sectors
 **Businesses
-*Places
-**Landmarks
+* Social Issues
+:* Caste
+:* Women Rights
+:* LGBTQ
 
 == மூல ஆவணம் ==
 https://docs.google.com/document/d/1lB_juQ3q0ubvMpbINZ8_blQpb1Iiut8H3pyJFcfoWu8/edit?usp=sharing
