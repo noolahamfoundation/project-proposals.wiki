@@ -35,6 +35,36 @@ Oor is where we live and/or where we feel attachment to.  Oor forms a basic unit
 * Digital Library records
 * Archival records
 * Online portal
+* Map and Data
+
+== Documentation Template (Sample) ==
+* Name
+* History
+* Administrative Units Info
+* Map of the Village - Point, and/or Polygon
+* Organizations 
+:* Schools
+:* Hospitals / Health Centres
+:* Community Centres
+:* Nearest Libraries
+:* Common Markets
+:* Religious Places
+* Natural Environment
+:* Water Bodies
+:* Forest
+:* Parks
+* Infrastructure
+:* Roads
+:* Playgrounds
+* Photographs of people
+* History
+* Economy & Industry & Handicrafts
+* Culture, Music
+* Festivals 
+* Social Issues
+:* Caste
+:* Women Rights
+:* LGBTQ
 
 == References ==
 *http://www.popline.org/node/416536
