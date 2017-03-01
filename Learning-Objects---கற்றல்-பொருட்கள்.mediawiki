@@ -16,5 +16,8 @@
 * Learning Object Metadata -  IEEE 1484.12.1 
 * Sharable Content Object Reference Model (SCORM) (Older standard)
 
+== References ==
+* The Instructional Use of Learning Objects - http://www.reusability.org/read/
+
 
 
