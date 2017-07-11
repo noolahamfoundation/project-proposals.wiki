@@ -1,14 +1,14 @@
-== Background ==
+## Background
 Village or Oor is where we live and/or where we feel attachment to.  Oor forms a basic unit of social, political, economical and cultural organization.  For many, the native place where they or their ancestors are from is key part of their identity and belonging.  Oor also can be an oppressive place, where age old caste system, patriarchy and superstitions trample individual and collective freedoms.  Village documentation aims to document, digitally preserve, provide access to information about the history, geography, natural and physical environment, people, organizations, statistics and works about a village.
 
-== Purpose ==
+## Purpose
 *Collect, analyze and provide access to data and information relevant to policy makers such as population aggregations, their spatial distributions and natural resources (Human Geography Mapping, GIS)
 *Provide documentation, archiving and access services for historical research, record keeping, cultural preservation and development 
 *Provide a platform for people of a community to engage and discuss matters relevant to their place
 *Aid economic and social development by identifying people, organizations and other resources needed for capacity development 
 *Strengthen the cultural heritage and tourism sectors by contributing to historical awareness and heritage appreciation
 
-== Key Stakeholders ==
+## Key Stakeholders
 * Villages
 * Diaspora
 * Researchers
@@ -17,7 +17,7 @@ Village or Oor is where we live and/or where we feel attachment to.  Oor forms a
 * Noolaham Foundation
 * Village and partner organizations
 
-== Activities ==
+## Activities
 *Literature Review
 **Bibliography
 **Statistics 
@@ -28,14 +28,14 @@ Village or Oor is where we live and/or where we feel attachment to.  Oor forms a
 **Village Documentation Survey
 *Dissemination - Online platform
 
-== Deliverables ==
+## Deliverables
 * Literature Review Report
 * Digital Library records
 * Archival records
 * Online portal
 * Map and Data
 
-== References ==
+## References
 *http://www.popline.org/node/416536
 *http://village.auroranewyork.org/wp-content/uploads/2010/11/Documentation.pdf
 *http://vdsa.icrisat.ac.in/Include/document/Documentation-VLS(2001-02%20to%202004-05).pdf
