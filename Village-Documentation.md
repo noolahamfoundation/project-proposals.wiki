@@ -19,13 +19,13 @@ Village or Oor is where we live and/or where we feel attachment to.  Oor forms a
 
 ## Activities
 *Literature Review
-**Bibliography
-**Statistics 
+    *Bibliography
+    *Statistics 
 *Site Visit
-**Photographs
-**Oral History
+    *Photographs
+    *Oral History
 *Field Work
-**Village Documentation Survey
+    *Village Documentation Survey
 *Dissemination - Online platform
 
 ## Deliverables
@@ -36,56 +36,56 @@ Village or Oor is where we live and/or where we feel attachment to.  Oor forms a
 * Map and Data
 
 ## References
-*http://www.popline.org/node/416536
-*http://village.auroranewyork.org/wp-content/uploads/2010/11/Documentation.pdf
-*http://vdsa.icrisat.ac.in/Include/document/Documentation-VLS(2001-02%20to%202004-05).pdf
-*http://www.trondek.ca/downloads/Moosehide%20CRMP%20Final%20draft%20FEB%202016.pdf
-*https://dhpraxisfall16.commons.gc.cuny.edu/2016/11/08/documentation-of-urban-witnessing-with-media-archival-data/
-*http://urbandesigncollective.org/projects-initiatives/urban-mapping-and-research/
-*http://onlinepresent.org/proceedings/vol122_2016/2.pdf
-*http://www.ceptarchives.org/Projects/vaghnagar-village-study 
-*http://hub.hku.hk/handle/10722/208067
-*https://www.theatlantic.com/international/archive/2015/04/india-villages-digital-archive-rural-sainath/390630/
-*https://www.slideshare.net/nishant_jaiswal/village-report
+* http://www.popline.org/node/416536
+* http://village.auroranewyork.org/wp-content/uploads/2010/11/Documentation.pdf
+* http://vdsa.icrisat.ac.in/Include/document/Documentation-VLS(2001-02%20to%202004-05).pdf
+* http://www.trondek.ca/downloads/Moosehide%20CRMP%20Final%20draft%20FEB%202016.pdf
+* https://dhpraxisfall16.commons.gc.cuny.edu/2016/11/08/documentation-of-urban-witnessing-with-media-archival-data/
+* http://urbandesigncollective.org/projects-initiatives/urban-mapping-and-research/
+* http://onlinepresent.org/proceedings/vol122_2016/2.pdf
+* http://www.ceptarchives.org/Projects/vaghnagar-village-study 
+* http://hub.hku.hk/handle/10722/208067
+* https://www.theatlantic.com/international/archive/2015/04/india-villages-digital-archive-rural-sainath/390630/
+* https://www.slideshare.net/nishant_jaiswal/village-report
 
 ## Appendix
-*Name
-*Name Origin
-*History
-*Administrative Units Info
-:* Map of the Village - Point, and/or Polygon
+* Name
+* Name Origin
+* History
+* Administrative Units Info
+    * Map of the Village - Point, and/or Polygon
 * Natural & Built Environment
-:* Water Bodies
-:* Forest
-:* Parks
-:* Roads
-:* Landmarks
-*Statistics and Indicators
-:* Demographics
-:* Education
-:* Health
-:* Economy
-:* Environment
-*People & Demographics
-*Organizations
-:* Schools
-:* Hospitals and Health Centres
-:* Community Centres
-:* Libraries
-:* Common Markets
-:* Playgrounds
-:* Tourist Attractions
-:* Religious Places
-*Education
-*Culture & Arts
-:* Festivals 
-*Economy & Handicrafts
-**Key Economic Sectors
-**Businesses
+    * Water Bodies
+    * Forest
+    * Parks
+    * Roads
+    * Landmarks
+* Statistics and Indicators
+    * Demographics
+    * Education
+    * Health
+    * Economy
+    * Environment
+* People & Demographics
+* Organizations
+    * Schools
+    * Hospitals and Health Centres
+    * Community Centres
+    * Libraries
+    * Common Markets
+    * Playgrounds
+    * Tourist Attractions
+    * Religious Places
+* Education
+* Culture & Arts
+    * Festivals 
+* Economy & Handicrafts
+    * Key Economic Sectors
+    * Businesses
 * Social Issues
-:* Caste
-:* Women Rights
-:* LGBTQ
+    * Caste
+    * Women Rights
+    * LGBTQ
 
 ## மூல ஆவணம்
 https://docs.google.com/document/d/1lB_juQ3q0ubvMpbINZ8_blQpb1Iiut8H3pyJFcfoWu8/edit?usp=sharing
