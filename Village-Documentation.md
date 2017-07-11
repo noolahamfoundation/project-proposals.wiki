@@ -18,15 +18,15 @@ Village or Oor is where we live and/or where we feel attachment to.  Oor forms a
 * Village and partner organizations
 
 ## Activities
-*Literature Review
-    *Bibliography
-    *Statistics 
-*Site Visit
-    *Photographs
-    *Oral History
-*Field Work
-    *Village Documentation Survey
-*Dissemination - Online platform
+* Literature Review
+    * Bibliography
+    * Statistics 
+* Site Visit
+    * Photographs
+    * Oral History
+* Field Work
+    * Village Documentation Survey
+* Dissemination - Online platform
 
 ## Deliverables
 * Literature Review Report
